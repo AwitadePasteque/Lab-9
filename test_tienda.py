@@ -1,13 +1,4 @@
-import pytest
-from selenium import webdriver
 from login_page import LoginPage  # Usando el modelo POM que creamos antes
-
-
-@pytest.fixture
-def driver():
-    driver = webdriver.Chrome()
-    yield driver
-    driver.quit()
 
 
 def test_login_fallido(driver):
